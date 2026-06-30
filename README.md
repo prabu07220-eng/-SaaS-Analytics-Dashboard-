@@ -7,10 +7,10 @@ A SaaS analytics dashboard with revenue and user growth tracking, a customer tra
 
 Field  Value
 
-Name - Prabu T
-Domain - frontend development 
-Intern ID-  CITS4941
-Project Name  - SaaS Analytics Dashboard 
+Name - Prabu T .
+Domain - frontend development .
+Intern ID-  CITS4941.
+Project Name  - SaaS Analytics Dashboard .
 Project Scope -  A frontend analytics dashboard simulating a SaaS company's metrics: revenue, MRR, active users, and churn over selectable time ranges, with a revenue-by-plan breakdown, a searchable/sortable customer transactions table, and a keyboard-driven command palette for navigation. 
 
 ## Features
