@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Pulse — SaaS Analytics Dashboard
 
 A SaaS analytics dashboard with revenue and user growth tracking, a customer transactions table, and a Cmd+K command palette — built with React, Vite, Tailwind CSS, and Recharts.
@@ -52,3 +53,6 @@ _Add 2–3 screenshots here after running locally — e.g. the Overview page, th
 ## Note on data
 
 All metrics, customers, and transactions are synthetically generated for demonstration purposes. No real company, customer, or financial data is used.
+=======
+# -SaaS-Analytics-Dashboard-
+>>>>>>> 525ab3b1cc643b6cf60c2c0b8f59230994fd740c
